@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook Clone</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f0f2f5;
+}
+.header{
+background:#1877f2;
+color:white;
+padding:15px;
+font-size:28px;
+font-weight:bold;
+text-align:center;
+}
+.container{
+max-width:500px;
+margin:auto;
+padding:15px;
+}
+.post-box{
+background:white;
+padding:10px;
+border-radius:10px;
+margin-bottom:15px;
+box-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+input,textarea{
+width:100%;
+padding:10px;
+margin:5px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+button{
+background:#1877f2;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+border-radius:5px;
+font-size:16px;
+}
+.post{
+background:white;
+padding:10px;
+margin-top:15px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+.post img{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="header">facebook</div>
+
+<div class="container">
+
+<div class="post-box">
+<input type="text" id="name" placeholder="Your Name">
+<textarea id="text" placeholder="What's on your mind?"></textarea>
+<input type="file" id="image">
+<button onclick="postData()">Post</button>
+</div>
+
+<div id="posts"></div>
+
+</div>
+
+<script>
+function postData(){
+let name=document.getElementById("name").value;
+let text=document.getElementById("text").value;
+let file=document.getElementById("image").files[0];
+
+let post=document.createElement("div");
+post.className="post";
+
+let html="<h3>"+name+"</h3><p>"+text+"</p>";
+
+if(file){
+let reader=new FileReader();
+reader.onload=function(e){
+post.innerHTML=html+"<img src='"+e.target.result+"'>";
+document.getElementById("posts").prepend(post);
+}
+reader.readAsDataURL(file);
+}else{
+post.innerHTML=html;
+document.getElementById("posts").prepend(post);
+}
+
+document.getElementById("name").value="";
+document.getElementById("text").value="";
+document.getElementById("image").value="";
+}
+</script>
+
+</body>
+</html></script>
+
+<div style="text-align:center; margin:20px;">
+  <a href="reels.html"><button>🎬 Reels</button></a>
+  <a href="groups.html"><button>👥 Groups</button></a>
+  <a href="marketplace.html"><button>🛒 Marketplace</button></a>
+  <a href="video.html"><button>📹 Watch</button></a>
+</div>
+
+</body>
+</html></script>
+
+<footer style="background:#1877f2;color:white;text-align:center;padding:15px;margin-top:20px;">
+  <p>© 2026 Facebook Clone</p>
+  <p>Made by Sameer</p>
+</footer>
+
+</body>
+</html></script>
+
+<footer style="background:#1877f2;color:white;text-align:center;padding:15px;margin-top:20px;">
+  <p>© 2026 Facebook Clone</p>
+  <p>Made by Sameer</p>
+</footer>
+
+</body>
+</html>... ड ...
+
+<div style="position:fixed;bottom:0;left:0;width:100%;background:#1877f2;padding:10px;display:flex;justify-content:space-around;">
+  <a href="index.html" style="color:white;text-decoration:none;">🏠 Home</a>
+  <a href="reels.html" style="color:white;text-decoration:none;">🎬 Reels</a>
+  <a href="groups.html" style="color:white;text-decoration:none;">👥 Groups</a>
+  <a href="marketplace.html" style="color:white;text-decoration:none;">🛒 Market</a>
+  <a href="profile.html" style="color:white;text-decoration:none;">👤 Profile</a>
+</div>
+
+</body>
+</html><div style="background:#1877f2;color:white;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;">
+  <h2 style="margin:0;">facebook</h2>
+  <div style="font-size:22px;">
+    🔍 &nbsp; 💬 &nbsp; 🔔 &nbsp; ☰
+  </div>
+</div><!DOCTYPE html>
+<html>
+<head>
+<title>My Facebook</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f0f2f5;
+}
+
+.header{
+  background:#1877f2;
+  color:white;
+  padding:15px;
+  font-size:25px;
+  font-weight:bold;
+}
+
+.postbox{
+  background:white;
+  margin:15px;
+  padding:15px;
+  border-radius:10px;
+}
+
+button{
+  background:#1877f2;
+  color:white;
+  border:0;
+  padding:10px;
+  border-radius:5px;
+}
+
+img{
+  width:100%;
+  border-radius:10px;
+}
+
+.bottom{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:#1877f2;
+  padding:10px;
+  display:flex;
+  justify-content:space-around;
+}
+
+.bottom a{
+  color:white;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  My Facebook
+</div>
+
+<div class="postbox">
+  <h3>Sameer</h3>
+  <p>Ye meri pehli post hai 👍</p>
+  <img src="https://picsum.photos/400/250">
+  <br><br>
+  <button>Like 👍</button>
+  <button>Comment 💬</button>
+</div>
+
+<div class="bottom">
+<a href="index.html">🏠 Home</a>
+<a href="reels.html">🎬 Reels</a>
+<a href="profile.html">👤 Profile</a>
+</div>
+
+</body>
+</html>
